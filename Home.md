@@ -11,6 +11,6 @@ This project is an AI-driven tool designed to help first-time homebuyers decide 
 
 ## Technologies Used
 - **Backend**: Python (Flask, Scikit-learn, Pandas)
-- **Frontend**: N/A
-- **APIs**: Zoopla API
-- **Deployment**: N/A
+- **Frontend**: JavaScript (React)
+- **APIs**: ONS API
+- **Deployment**: Docker
