@@ -9,7 +9,7 @@ This page contains the artefacts and documentation for the AI-Powered Rent vs Bu
 1. [System Architecture](./docs/SystemArchitecture.md)
 2. [Flowchart](./docs/Flowchart.md)
 3. [Single-File Python Code](./docs/SingleFileCode.md)
-4. [GraphQL Example](./docs/GraphQL.md)
+4. [Use-Case Diagram](./docs/UseCaseDiagram.md)
 
 ---
 
