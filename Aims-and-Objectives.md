@@ -30,3 +30,28 @@ The aim of this project is to develop an **AI-powered financial advisory tool** 
    - Comply with data protection regulations such as GDPR.
 
 
+## Indicative Resources and Technologies
+
+**Programming Languages**:
+  - Python: For backend development and AI model implementation.
+  - JavaScript, HTML, CSS: For frontend development.
+
+**Machine Learning Frameworks**
+  - Scikit-learn: For training and testing machine learning models.
+  - TensorFlow or PyTorch: For advanced AI functionalities if needed.
+
+**Data and APIs**
+  - ONS API: To fetch real-time housing and economic data.
+  - Supplementary APIs: For mortgage rates or additional real estate data.
+
+**Visualization Tools**
+  - Matplotlib, Seaborn: For static visualizations.
+  - Plotly, Dash: For dynamic, interactive visualizations.
+
+**Development Frameworks**
+  - Flask or Django: For backend development.
+  - React or Angular: For building a user-friendly frontend.
+
+**Version Control**
+  - Git and GitHub: For collaborative development and version management.
+
