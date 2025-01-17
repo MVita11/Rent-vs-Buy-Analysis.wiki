@@ -27,5 +27,4 @@ This project seeks to address these gaps by developing an AI-powered decision-ma
 2. Provides personalized recommendations tailored to individual financial profiles and preferences.
 3. Enhances user understanding with intuitive visualizations and transparent explanations of the recommendation logic.
 
-By addressing these challenges, the **AI-Powered Rent vs. Buy Advisor** aims to empower users with actionable, data-driven insights to make informed financial decisions.
 
