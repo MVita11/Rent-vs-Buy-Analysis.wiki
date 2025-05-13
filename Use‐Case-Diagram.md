@@ -3,7 +3,7 @@
 The use-case diagram illustrates the interactions between the user and the system components of the Rent vs Buy Advisor.
 
 ## Diagram
-![Use-Case Diagram](../images/UseCaseDiagram.png)
+![Use-Case Diagram](https://img.plantuml.biz/plantuml/png/NL9DJy904BqtwN-OzAI77iJYqO152LSGlN0PsW4sARDaTxP8Z8d_mN_eBt5Rbj1wsCdCotjlFh8ZAsZ4xQiu4YKLmT8IvEZ3HE7Mu1v-ltzWJYnGMtXo9tXHZ5meh61Srifg4qTnX8Le0uaNcmJGmh813HM2lFMcITSWo61niaBx13xZ2A1vpbBHT4vcV73IQJH1mRDjVjSZlYawzeQRatMLs40U_7CLCdvGE2hPGRv3MMi9pFiUSqe2unayVnmgP1IbUSKtkUQQZ6rBh6w3CEi9vuxXtHkdimqi2c8qIb-66VQPL92gwRhaYbyDbfJgpGQcJfKUfQ1yQ8xvrOGbfEdZ-GgNT71D_H8-X2AxuiC67tRuUHQArdb4NBOVu0y0)
 
 ---
 
